@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">pr15_1_Evsyukov</string>
+    <string name="Hello">Привет</string>
+    <string name="stroka1">Настажлайся отборочными.</string>
+    <string name="stroka2">Будь внимателен.</string>
+    <string name="stroka3">Делай хорошо.</string>
+    <string name="button">Войти в аккаунт</string>
+    <string name="question">Еще нет аккаунта?</string>
+    <string name="registr">Зарегестрируйтесь</string>
+    <string name="Sign_in">Sign in</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+</resources>
